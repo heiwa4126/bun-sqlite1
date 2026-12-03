@@ -12,10 +12,10 @@
 		"insert1": "bun src/insert1.ts",
 		"upsert1": "bun src/upsert1.ts",
 		"upsert2": "bun src/upsert2.ts",
-		"format": "oxfmt",
-		"lint": "oxlint",
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
 		"lint-tsc": "tsc --noEmit",
-		"check": "oxfmt && oxlint --fix"
+		"check": "bun fmt && bun check --no-script"
 	},
 	"devDependencies": {
 		"@types/bun": "latest"
